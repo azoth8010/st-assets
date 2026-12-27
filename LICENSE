@@ -1,0 +1,23 @@
+All Rights Reserved
+
+Copyright (c) zephyr (azoth8010)
+
+This repository hosts static assets prepared for companion SillyTavern
+character cards maintained by the repository owner.
+
+Permitted uses:
+- Runtime loading by the companion character cards via CDN or raw URLs.
+- Personal, local offline caching inside the player's own browser (e.g.
+  IndexedDB) or local SillyTavern /user/files/ directory for private play.
+
+Prohibited uses without explicit written permission from the copyright holder:
+- Redistribution, mirroring, re-uploading, or bundling into third-party packs.
+- Modification, derivative redistribution, or republishing under another name.
+- Any commercial use, paid access, or resale in any form.
+
+Fan-work notice:
+Characters, worldbuilding, and recipes featured in card asset packs originate
+from their respective creators and publishers (for "manfan", Ryoko Kui's
+"Delicious in Dungeon" / 「ダンジョン飯」). All original rights remain with their
+respective owners. If any material infringes upon your rights, please open an
+issue in this repository for prompt removal.

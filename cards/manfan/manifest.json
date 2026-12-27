@@ -1,0 +1,670 @@
+{
+  "schema": 1,
+  "repo": "azoth8010/st-assets",
+  "card": "manfan",
+  "version": "1.1.0",
+  "count": 110,
+  "totalBytes": 10629526,
+  "files": [
+    {
+      "file": "boiled-mimic.webp",
+      "bytes": 219660,
+      "sha256": "dde0aade946459b1e68a1d0aea527a22b82af5e9f683bad77314ea9cf0ea2a1e",
+      "group": "cg"
+    },
+    {
+      "file": "candied-mandrake.webp",
+      "bytes": 185252,
+      "sha256": "8d6f440606110927c1b7b67f7b1090e3fb3359975dbbaff7423f6ce64377c413",
+      "group": "cg"
+    },
+    {
+      "file": "changeling-dumplings.webp",
+      "bytes": 213034,
+      "sha256": "eeee9f74bf23dd365a3defe96b7937690b1eb894a7688fdfe7a1ca668a46151b",
+      "group": "cg"
+    },
+    {
+      "file": "cockatrice-sauerkraut.webp",
+      "bytes": 231784,
+      "sha256": "c28fd0a665dd322b96614f4f1dd97ed7a9f8dd3f6e48b2ee9540268151dff549",
+      "group": "cg"
+    },
+    {
+      "file": "exorcism-sorbet.webp",
+      "bytes": 199334,
+      "sha256": "3b97c9432cd9c80a62dfe2e5792c171873559bc4733861f6e6e52ebb2c5cff5b",
+      "group": "cg"
+    },
+    {
+      "file": "giant-bat-tempura.webp",
+      "bytes": 223560,
+      "sha256": "95a58075a49c5990bc9d186abec0cbd201d2ca9600adf6fd9bf8b9e3f7631ffb",
+      "group": "cg"
+    },
+    {
+      "file": "golem-field-veggie-lunch.webp",
+      "bytes": 219478,
+      "sha256": "fb550d970f2f643ada4be2a85b144ef88f3a3d6dd6c96378b1c5bc7c423a8b92",
+      "group": "cg"
+    },
+    {
+      "file": "grain-porridge.webp",
+      "bytes": 188594,
+      "sha256": "f85a87b00c05f38842ae3f8d4c362694fe8023bb8a1f2a77a928481984a9870e",
+      "group": "cg"
+    },
+    {
+      "file": "grilled-kelpie.webp",
+      "bytes": 212754,
+      "sha256": "92e2238460bafc9f56691c1032ef72b72cf43434d70cc03b0304362c7d88a509",
+      "group": "cg"
+    },
+    {
+      "file": "grilled-walking-mushroom.webp",
+      "bytes": 105616,
+      "sha256": "2a3c0ffd3450d07f4a2037645771712755c932f3d43954e856bfd7e77bdafc27",
+      "group": "cg"
+    },
+    {
+      "file": "hippogriff-soup.webp",
+      "bytes": 204012,
+      "sha256": "e672235fcb8f29189bfecfd153481d8ab69b1a28b13e73245ef31865b90d2519",
+      "group": "cg"
+    },
+    {
+      "file": "holy-water.webp",
+      "bytes": 229446,
+      "sha256": "6dd418257850e8d984e5d9055d9d5a585aa753fb6f975cb3e31bcdaf774e8a8c",
+      "group": "cg"
+    },
+    {
+      "file": "ice-golem-custard.webp",
+      "bytes": 222432,
+      "sha256": "9cc7d8f2814fdf020e24b75f4db50779ddfb3931ed1502ce73dc01a7227b8a28",
+      "group": "cg"
+    },
+    {
+      "file": "man-eating-plant-tart.webp",
+      "bytes": 183282,
+      "sha256": "1796eeecd493ddf90ef7c4822e963fd66c5bcb40468c93cafe6be15d9d9a3a55",
+      "group": "cg"
+    },
+    {
+      "file": "mandrake-basilisk-omelet.webp",
+      "bytes": 177176,
+      "sha256": "8a1da3b0e017d02f25367ec181686e48d4e5c53b95a5ece350e05b2c0fa91229",
+      "group": "cg"
+    },
+    {
+      "file": "mandrake-kakiage.webp",
+      "bytes": 216308,
+      "sha256": "5b865de572805b6b5f6346cfceb06b0c4ce395160fc3e7f190f1b679e812b0c4",
+      "group": "cg"
+    },
+    {
+      "file": "portable-meal.webp",
+      "bytes": 206156,
+      "sha256": "e6d89eba58b0fbcbfb766c3f9bd3cff4a85250bef34567fff72b7f810ef4290d",
+      "group": "cg"
+    },
+    {
+      "file": "red-dragon-meal.webp",
+      "bytes": 215646,
+      "sha256": "b46828b54235f0150d5196bf1d019dbbc7e60ec8afdc4d5b762b56de9950e704",
+      "group": "cg"
+    },
+    {
+      "file": "roast-basilisk.webp",
+      "bytes": 211132,
+      "sha256": "c8a44c80a8b4255c23b342f4f713ac0e79a6f03aea065e5fdbf78ba4ee24ece5",
+      "group": "cg"
+    },
+    {
+      "file": "scorpion-mushroom-hotpot.webp",
+      "bytes": 207352,
+      "sha256": "50e91da9b6c4191798a15dba04591259a845b272379dc365fb011e8cef1d7df5",
+      "group": "cg"
+    },
+    {
+      "file": "soul-eggs-benedict.webp",
+      "bytes": 181346,
+      "sha256": "c04e524d480d4c1193e9d0db227ab2c6ab97f9df55a5dd5df0f4686ec20fb8ea",
+      "group": "cg"
+    },
+    {
+      "file": "stone-baked-cockatrice-egg.webp",
+      "bytes": 202976,
+      "sha256": "261b501d48b9ef5f72e57793f6079f8d69d33e8bc9c8b097dd1db986b5b5fa0e",
+      "group": "cg"
+    },
+    {
+      "file": "tentacle-gnocchi.webp",
+      "bytes": 220140,
+      "sha256": "c7e74231a235e396c84757c5ff0d2ac2a82c80fd7652f38163e2c07c4ef9f831",
+      "group": "cg"
+    },
+    {
+      "file": "tentacle-kelpie-stew.webp",
+      "bytes": 210036,
+      "sha256": "0198cea2c8d5e19733faf3d766f8d70a750012cf9a135e8468f27f81438620d5",
+      "group": "cg"
+    },
+    {
+      "file": "treasure-insect-snacks.webp",
+      "bytes": 233854,
+      "sha256": "57f1283ebe32717a6b59d6d7b67c8a15bfcb104c05d7244f77fd754f4e4cd612",
+      "group": "cg"
+    },
+    {
+      "file": "veggie-chicken-stew.webp",
+      "bytes": 229466,
+      "sha256": "c2b1b0357f670e17efe97702efe777e7d9709b44102e3e2a561073da7acbd6fb",
+      "group": "cg"
+    },
+    {
+      "file": "boiled-mimic-s.webp",
+      "bytes": 19454,
+      "sha256": "cb69fb74afbb2019bda401dc8b36a222dd6fd8e37e0b8e5cbb84b65255a67679",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "candied-mandrake-s.webp",
+      "bytes": 25738,
+      "sha256": "6a631eabcc9c854e901b74365e8d35c1ffc0fba681359bf125caf7a1db1f9abe",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "changeling-dumplings-s.webp",
+      "bytes": 18906,
+      "sha256": "173703cac3dcdf495b77d371ba316de9dba9483e555359c75049b7317cf8954d",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "cockatrice-sauerkraut-s.webp",
+      "bytes": 18584,
+      "sha256": "1a378135fae4da19b5305e5d0ce435aa6fadaaa00d453fd31f74dd298f3bbedf",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "exorcism-sorbet-s.webp",
+      "bytes": 24996,
+      "sha256": "fb1f72859fd55234aa781abab9fa067de050ace14b1be79658a0e4d5be287091",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "giant-bat-tempura-s.webp",
+      "bytes": 33826,
+      "sha256": "27ece28669171513dfb97ada89d81fe26992357c67c78c1276880dd3652e4289",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "golem-field-veggie-lunch-s.webp",
+      "bytes": 17530,
+      "sha256": "908c5ddbe1d7bf9116f77cee48d8896b30b5fd4a53e288ccc6c8556e4250267c",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "grain-porridge-s.webp",
+      "bytes": 18596,
+      "sha256": "ab12cfb259d5664899fc7de3c009120c3209d8ae6a9a44df18e0789da2073250",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "grilled-kelpie-s.webp",
+      "bytes": 20464,
+      "sha256": "cc5f2e2f42fc2ffc00998142d278962ce32c99422f80318f41b8d1eacc95bfe3",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "grilled-walking-mushroom-s.webp",
+      "bytes": 18576,
+      "sha256": "22d532a182ebc068a1f6a541f10f27e64daa9cab813aa58ee231e853b956c13d",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "hippogriff-soup-s.webp",
+      "bytes": 19672,
+      "sha256": "f902a07858ed81163bf4ed7e842eaa6b08da57280613569707a3c56069105884",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "holy-water-s.webp",
+      "bytes": 42590,
+      "sha256": "76613959654251393b7a2fb88ef4bee2a4518714b6f5bfc7cfc799b1c31b2b52",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "ice-golem-custard-s.webp",
+      "bytes": 23346,
+      "sha256": "5becd46d9f25c3478918cbdf099f4dabf20dd0c8abd1d41876a1ba66ca9a653c",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "man-eating-plant-tart-s.webp",
+      "bytes": 19594,
+      "sha256": "0e8420ab5f7dd045744da6e0ca6a77e8e6ad030008137e37d92deceb6781e412",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "mandrake-basilisk-omelet-s.webp",
+      "bytes": 16786,
+      "sha256": "7057e00bf627b55cc66f413974d04a608803d5de8756d603e5e50b9612366beb",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "mandrake-kakiage-s.webp",
+      "bytes": 29736,
+      "sha256": "8cdedeb18e73a664a4c593dc795b2349978b49ebaae9e5fcfc3d809c5fa7e766",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "portable-meal-s.webp",
+      "bytes": 17960,
+      "sha256": "589e271d29a47e4778f00f5b17a609583ae802bf116d18e2253c6c10c1216dac",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "red-dragon-meal-s.webp",
+      "bytes": 32032,
+      "sha256": "da06c5a9bf347ae82a3c45517c8bda700dbcc9a61a95cb3d0f9ebb6671cf5acb",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "roast-basilisk-s.webp",
+      "bytes": 22000,
+      "sha256": "f534d4e13ff1e355c9ca71ce7641d50e802fd6afbf3cd1010f259996e47b4c76",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "scorpion-mushroom-hotpot-s.webp",
+      "bytes": 19982,
+      "sha256": "218500492ae92464bb52771255290e94609ce66cec3928144e20cac3a12687a1",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "soul-eggs-benedict-s.webp",
+      "bytes": 16506,
+      "sha256": "0412148c311f75d173fc04ae9b8567e8e7b1323dbedbae3d9b9cbd527d34905f",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "stone-baked-cockatrice-egg-s.webp",
+      "bytes": 15310,
+      "sha256": "1c1664e73b2e2421ab587459238c57b39e9a544cb9c5b0444c1f4d3e84d575e0",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "tentacle-gnocchi-s.webp",
+      "bytes": 20514,
+      "sha256": "71674772fa32855c9a0f9d86b31629892e040095984ae57f54652c7dab249c8f",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "tentacle-kelpie-stew-s.webp",
+      "bytes": 18992,
+      "sha256": "eb1d1e01a66a4f87fffcde853d896cae397ec80b6801b6700d88145297465352",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "treasure-insect-snacks-s.webp",
+      "bytes": 19810,
+      "sha256": "f492278634c6b34cf8e2b5eb6e0929723d8f3c1805020b35513fa4269cedbd1f",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "veggie-chicken-stew-s.webp",
+      "bytes": 19768,
+      "sha256": "d5e289eef905e551cbed704a4173bfcff436f0e591e1bd1c23e4cccc47ee166b",
+      "group": "cg_thumb"
+    },
+    {
+      "file": "bg-b1.webp",
+      "bytes": 207564,
+      "sha256": "af0cafc7f908b238f780e554af09d7356fe327e61952810fd64007504260fcbc",
+      "group": "core"
+    },
+    {
+      "file": "bg-b2.webp",
+      "bytes": 174048,
+      "sha256": "edecc00557cc49458f807714277cbbbac23625b0be89e372f192c5f54b9879e2",
+      "group": "core"
+    },
+    {
+      "file": "bg-b3.webp",
+      "bytes": 323778,
+      "sha256": "e6e9631e005d8263e651e5fd1dd27cc36e232e95753bac2ac948420ac46a7775",
+      "group": "core"
+    },
+    {
+      "file": "bg-b4.webp",
+      "bytes": 172350,
+      "sha256": "4767a2d047e516f497e6530e716d33decbfcceb8639534f6085400b715b5e6bc",
+      "group": "core"
+    },
+    {
+      "file": "bg-b5.webp",
+      "bytes": 218172,
+      "sha256": "7fb6ff37bd7da32106a587706099ce48c1115193869a3890303b438359bbc2da",
+      "group": "core"
+    },
+    {
+      "file": "bg-b6.webp",
+      "bytes": 246160,
+      "sha256": "825002c6e9933c9564a607affd8906a6e70270ebca15ed78d6419e3fd4b610cf",
+      "group": "core"
+    },
+    {
+      "file": "bg-b7.webp",
+      "bytes": 219996,
+      "sha256": "ddbf05af3455185d483e93078c3d68980d41ef8507725b3ac999c15b7faabc0b",
+      "group": "core"
+    },
+    {
+      "file": "bg-b8.webp",
+      "bytes": 254336,
+      "sha256": "24c9fdb2939ceabdf016750de440cd0b8832828ce63dd9c8604856b7cf43f495",
+      "group": "core"
+    },
+    {
+      "file": "bg-golden.webp",
+      "bytes": 254336,
+      "sha256": "5e38bb6f7a7cb3249ac3c777ca062210076193d6df812899ac3487728766b917",
+      "group": "core"
+    },
+    {
+      "file": "bg-island.webp",
+      "bytes": 231512,
+      "sha256": "442319255395189d138000201abf7b1126f587d9d75013dc5a99f9adc39a06b3",
+      "group": "core"
+    },
+    {
+      "file": "maze-s.webp",
+      "bytes": 677866,
+      "sha256": "c92f5b479c5cd9ed8ce6c7551d27df7cccef9e76155d1f984a311e2b2bbd59bd",
+      "group": "core"
+    },
+    {
+      "file": "world-s.webp",
+      "bytes": 240470,
+      "sha256": "7f9817a0813bf027abc5ac7c88714a890b6e35e9bd4b8ae2657222dc7463bacd",
+      "group": "core"
+    },
+    {
+      "file": "benichidori.webp",
+      "bytes": 18098,
+      "sha256": "2444cfe5ca0d8021422141452480bb2b84da18c8c88ad955ff14c09c490adafb",
+      "group": "portraits"
+    },
+    {
+      "file": "brigan.webp",
+      "bytes": 37194,
+      "sha256": "2a3eb01ee99f6c673955b0dff820b47992be3549bad39e8758b239ee2f6d39b1",
+      "group": "portraits"
+    },
+    {
+      "file": "chilchuck.webp",
+      "bytes": 22042,
+      "sha256": "e923276bb523dfe30574ccb962e5a36d61d7edb0b3619440d8f9a5fb336e586d",
+      "group": "portraits"
+    },
+    {
+      "file": "cithis.webp",
+      "bytes": 34938,
+      "sha256": "85483921a09dca386ca0f4e6764cba0fe209b66cfeb04a1e68dc32a377a42bb8",
+      "group": "portraits"
+    },
+    {
+      "file": "dandan.webp",
+      "bytes": 22206,
+      "sha256": "3f3df66ee8f2343c65ac24d66e50eb7bb68768ec7c6055f058cad398b8cf02fa",
+      "group": "portraits"
+    },
+    {
+      "file": "daya.webp",
+      "bytes": 21466,
+      "sha256": "4721fd1aa8a0f85ab10c983405d1b94d078d985bfea6c608723e4229f3f49a03",
+      "group": "portraits"
+    },
+    {
+      "file": "delgal.webp",
+      "bytes": 55392,
+      "sha256": "d8a5cf50cc8106213e9aa3065a74fb6650bce9cb539a65254d0f5e50a67816fe",
+      "group": "portraits"
+    },
+    {
+      "file": "donato.webp",
+      "bytes": 42532,
+      "sha256": "b71d4dcc3ecb04a6960b52c0ae40a5b64108566735ecdedb31c02f8717a0b189",
+      "group": "portraits"
+    },
+    {
+      "file": "doni.webp",
+      "bytes": 25242,
+      "sha256": "03922e1354280e8aac34eac21f62de0acd6d5910070d13602627be48640e8273",
+      "group": "portraits"
+    },
+    {
+      "file": "elf-queen.webp",
+      "bytes": 29150,
+      "sha256": "69d757b9a8e43ff0c3008d9bbbaba9e1b374f956898ad9fc9a4d6fa50bb70620",
+      "group": "portraits"
+    },
+    {
+      "file": "falin.webp",
+      "bytes": 26106,
+      "sha256": "c56045516454c8d416a094732f4faeafdbb25d8f8d96ba9f3f1aa68e35eae744",
+      "group": "portraits"
+    },
+    {
+      "file": "fionil.webp",
+      "bytes": 51520,
+      "sha256": "a909aac1f1b455f68eb72272276802be510583d54d6f1e91d82b8f331864923e",
+      "group": "portraits"
+    },
+    {
+      "file": "flamela.webp",
+      "bytes": 39334,
+      "sha256": "333fd5cac4043f5a1f46382b9b7047ba6aff885979c71942f718c3d8a2c6dac3",
+      "group": "portraits"
+    },
+    {
+      "file": "fleki.webp",
+      "bytes": 26768,
+      "sha256": "2f148792da371cd9d01cd8f7ca3a32f49e2538ec1021b8bb1533e7cab301a068",
+      "group": "portraits"
+    },
+    {
+      "file": "gillin.webp",
+      "bytes": 40306,
+      "sha256": "30232cb2fea860c3fb88977921dd10064a58d8d96e961b48aa63e5d7210ff0eb",
+      "group": "portraits"
+    },
+    {
+      "file": "hien.webp",
+      "bytes": 22078,
+      "sha256": "fbd4f355c20c4adf93cccf264561112fd7de3eaf795314cc152d4bbcb6caf3e0",
+      "group": "portraits"
+    },
+    {
+      "file": "holm.webp",
+      "bytes": 32172,
+      "sha256": "6602e42b1a481188e01617e7a747a8d3c404d5d5e0f1793c5a67b45d9964f5e6",
+      "group": "portraits"
+    },
+    {
+      "file": "inutade.webp",
+      "bytes": 25632,
+      "sha256": "0d65c3428c24f8fdf590cdb5f2d73427e5c8787ed3132244fbf5cc83ee6b774c",
+      "group": "portraits"
+    },
+    {
+      "file": "invar.webp",
+      "bytes": 34370,
+      "sha256": "99baa2fc6067e32d2122268a21b79649e1a5cfe86efcbba475caf8bef43c5612",
+      "group": "portraits"
+    },
+    {
+      "file": "izutsumi.webp",
+      "bytes": 30450,
+      "sha256": "2d7b37628aca094813c57f65ca96b259777210c5df247a7d36f65b0fe55b3f91",
+      "group": "portraits"
+    },
+    {
+      "file": "kabru.webp",
+      "bytes": 30572,
+      "sha256": "7a8dbdea54e6da8902c02a87abc856149a741f670d8058765370cc12e83b2e24",
+      "group": "portraits"
+    },
+    {
+      "file": "kaka.webp",
+      "bytes": 14456,
+      "sha256": "46ec466980d382c10b799f2b3f3b563ba3e9242c360369c0bcf62cb954de96ab",
+      "group": "portraits"
+    },
+    {
+      "file": "kensuke.webp",
+      "bytes": 52322,
+      "sha256": "2f0e13ece47f12dcbeb905134914d5eff807a70654ab03079282de370e9b8733",
+      "group": "portraits"
+    },
+    {
+      "file": "kiki.webp",
+      "bytes": 18544,
+      "sha256": "506b3179b617ca31d046c49f5ef4bde5cd1a1f37642d1489011b90f0f794df32",
+      "group": "portraits"
+    },
+    {
+      "file": "kuro.webp",
+      "bytes": 29806,
+      "sha256": "0b95464270b67fb68d7f2f62e7a1a7bf991338ab335857e4e536b8cdeb67ebb3",
+      "group": "portraits"
+    },
+    {
+      "file": "laios.webp",
+      "bytes": 35962,
+      "sha256": "f4f3ff93cdeda9635ba575112579be99c097dc5ac68236ac095b8f833caf5b55",
+      "group": "portraits"
+    },
+    {
+      "file": "leed.webp",
+      "bytes": 25166,
+      "sha256": "2c5e79c7645a20582dc7ce59cf4239e8c4d8e0a91e39e9e9e241993a3f8fcb6c",
+      "group": "portraits"
+    },
+    {
+      "file": "lycion.webp",
+      "bytes": 27380,
+      "sha256": "1e61a561ae7f6bd7722852076f46d749c08b851f60527ee63338112c4924f622",
+      "group": "portraits"
+    },
+    {
+      "file": "maizuru.webp",
+      "bytes": 21786,
+      "sha256": "819dbaf7eaf8fcd123cbdddb243755b59aecff0506ba29f89456cb96c6c3fcb6",
+      "group": "portraits"
+    },
+    {
+      "file": "marcille.webp",
+      "bytes": 47544,
+      "sha256": "5afe3fe61ec58d5982dd2d737e90b1542187c73569e59fb899147f320b88189f",
+      "group": "portraits"
+    },
+    {
+      "file": "mickbell.webp",
+      "bytes": 21870,
+      "sha256": "a63a3575340e642e92de753aff266c0f1f87fcc87e8f259a609cfed792bda601",
+      "group": "portraits"
+    },
+    {
+      "file": "milsiril.webp",
+      "bytes": 27246,
+      "sha256": "da4dacb768e94e6230b0bc909b57739d65db3e2fa6fc989423fd99064319c6e8",
+      "group": "portraits"
+    },
+    {
+      "file": "mithrun.webp",
+      "bytes": 35944,
+      "sha256": "9458baf863e26e469a4c9010ad563f672495639e8d50f9bb26ed3e1c306ef5e2",
+      "group": "portraits"
+    },
+    {
+      "file": "namari.webp",
+      "bytes": 26334,
+      "sha256": "0998250eb8540ee2a02c6f09f004cf46b094c280057a622289a31659c029dd4a",
+      "group": "portraits"
+    },
+    {
+      "file": "otta.webp",
+      "bytes": 20702,
+      "sha256": "5c153089a6ff3187c3db9c8ec8628eee30b7639c63c2b73c8dd43d2fcf4ac0b1",
+      "group": "portraits"
+    },
+    {
+      "file": "pattadol.webp",
+      "bytes": 32090,
+      "sha256": "64d58aa66bdc325c92315c05799ad62f5256833cb7e604832a53c180ef81d0a0",
+      "group": "portraits"
+    },
+    {
+      "file": "rinsha.webp",
+      "bytes": 19894,
+      "sha256": "3d01dfd08e082a423884752eaed8f586943fd5da06bf66f3815c5d5127485a7d",
+      "group": "portraits"
+    },
+    {
+      "file": "senshi.webp",
+      "bytes": 36112,
+      "sha256": "77400d1cdd68b1efaac269550d933403f57d78e06b5ac3439153d552cddecc2d",
+      "group": "portraits"
+    },
+    {
+      "file": "shuro.webp",
+      "bytes": 46042,
+      "sha256": "3fe32ed8799fd297de8964e7e3f7fb17e1adabdfa03c2782fb27350ee367ebd0",
+      "group": "portraits"
+    },
+    {
+      "file": "tansu.webp",
+      "bytes": 37648,
+      "sha256": "3808d06fa8c4ced25a612b9a9adb9a5123b10675245fa5fd7586f0eda4f7f10c",
+      "group": "portraits"
+    },
+    {
+      "file": "thistle.webp",
+      "bytes": 37386,
+      "sha256": "77739d12a5fe13fee45f1d9b8eda321b5086a65b9232b93ddf3d6b92d26673ea",
+      "group": "portraits"
+    },
+    {
+      "file": "totan.webp",
+      "bytes": 19608,
+      "sha256": "c1e8a1c7ee700bb644f095f373b90bf51d48a9d0b9d3f26f496d10cdc8ea0ec4",
+      "group": "portraits"
+    },
+    {
+      "file": "winged-lion.webp",
+      "bytes": 95858,
+      "sha256": "f7790553056cf179c178d0e398983bb1a197ee5118f628bfddd5427de2430197",
+      "group": "portraits"
+    },
+    {
+      "file": "yaad.webp",
+      "bytes": 41904,
+      "sha256": "cb6a45e74985eb9914742c02089e91818b979b9d340fd6aa36b7a431c2ce728d",
+      "group": "portraits"
+    },
+    {
+      "file": "yarn.webp",
+      "bytes": 26464,
+      "sha256": "d02cdaff58a4f0e03a9ab1215ab7ff38a3635efef86961dc2fd31bd4f49004d5",
+      "group": "portraits"
+    },
+    {
+      "file": "zon.webp",
+      "bytes": 22208,
+      "sha256": "cbfe2051a5ee4b33159753e4e7056d95d5cea9747fcf40a136bdb0ec55046705",
+      "group": "portraits"
+    }
+  ]
+}
