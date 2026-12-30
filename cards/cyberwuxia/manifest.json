@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "repo": "azoth8010/st-assets",
+  "card": "cyberwuxia",
+  "version": "1.0.0",
+  "count": 3,
+  "totalBytes": 434516,
+  "files": [
+    {
+      "file": "silhouette-female.webp",
+      "bytes": 33736,
+      "sha256": "79ea49568c7e9271ce4c114b366d43a77ca2c60bd6242b2fe64ca0b08d4e8689",
+      "group": "core"
+    },
+    {
+      "file": "silhouette-male.webp",
+      "bytes": 28830,
+      "sha256": "a9a6ddd2d918e98dbaf01d38b8dfa284c8b54112a340bd6b7f29e97d426d257c",
+      "group": "core"
+    },
+    {
+      "file": "world-map.webp",
+      "bytes": 371950,
+      "sha256": "0f92e4b2d4722f3068765bfaa9b36bcc5a8db49f746fd0077cc108f6304e025e",
+      "group": "core"
+    }
+  ]
+}
