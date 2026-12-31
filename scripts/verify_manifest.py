@@ -11,6 +11,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS_DIR = os.path.join(ROOT, 'cards')
 MAX_TOTAL_BYTES = 45 * 1024 * 1024
+SOFT_CARD_BYTES = 15 * 1024 * 1024
 MAX_FILE_BYTES = 20 * 1024 * 1024
 
 
@@ -89,6 +90,8 @@ def main():
 
         grand_total += card_total
         print(f'[ok] {cid}: {len(files)} files, {card_total / 1024 / 1024:.2f} MB')
+        if card_total > SOFT_CARD_BYTES:
+            print(f'[warn] {cid}: {card_total / 1024 / 1024:.2f} MB exceeds 15.00 MB soft per-card quota')
 
     if grand_total >= MAX_TOTAL_BYTES:
         errors.append(f'total repo assets {grand_total / 1024 / 1024:.2f} MB >= 45 MB limit')

@@ -24,7 +24,13 @@ st-assets/
 ## 容量约定
 
 - jsDelivr 对单个公开仓库有 **50 MB** 软上限，单文件上限 **20 MB**。
-- 本仓 CI 将全部 `cards/` 总体积卡在 **45 MB** 以内；将来接近 **40 MB** 时新开 `st-assets-2` 分仓。
+- **单卡软配额 10–15 MB**：`scripts/verify_manifest.py` 会在单卡超过 **15 MB** 时打印 `[warn]` 提醒（不阻断）；超标的高清立绘/背景请走外部对象存储或独立分仓。
+- 本仓 CI 将全部 `cards/` 总体积卡在 **45 MB** 以内；接近 **40 MB** 时新开 `st-assets-2` 分仓。
+
+## 多卡协作规范
+
+- 单卡素材仅改动 `cards/<slug>/` 与对应 `scripts/build_<slug>.py`，不得修改或重编他卡文件。
+- 推送前先 `git pull --rebase`，再执行 `python -X utf8 scripts/verify_manifest.py` 确认全部清单字节数、SHA-256 与总容量通过。
 
 ## 版权声明
 
